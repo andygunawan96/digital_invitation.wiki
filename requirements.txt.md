@@ -1,3 +1,4 @@
+```
 arrow==0.13.1
 automium==0.2.6
 automium-web==0.1.1
@@ -45,3 +46,4 @@ numpy==1.19.5
 pytesseract==0.3.0
 opencv-python==4.3.0.38
 imutils==0.5.4
+```
